@@ -38,7 +38,8 @@ content of `ghl-code.txt` where the card should appear.
 
 ## Premium variant
 
-Premium style: the logo sits on a black "card face" image (`sumrize-card-face-plain.png`,
+Premium style: the logo sits on a black "card face" image (`sumrize-card-face-plain-sig-gold.png`,
+with Mika's signature in gold; `sumrize-card-face-plain.png` is the earlier version without it,
 graphite with a soft shadow, no chip, so it does not look like a payment card).
 
 | File | Purpose |
