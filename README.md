@@ -38,7 +38,13 @@ content of `ghl-code.txt` where the card should appear.
 
 ## Premium variant
 
-`sumrize-premium-review-widget.html` is the same card with a 2px black outline and a black
-"metal card" face (`sumrize-card-face.png`, chip, contactless symbol, VALUE > VANITY, MJB in gold)
-instead of the logo tile, and a Google G with a black ring (`google-g-black-ring.png`).
-Install it the same way as the normal card.
+Premium style: the logo sits on a black "card face" image (`sumrize-card-face-plain.png`,
+graphite with a soft shadow, no chip, so it does not look like a payment card).
+
+| File | Purpose |
+| --- | --- |
+| `sumrize-premium-review-widget.html` | Premium card, light grey frame. GHL: `ghl-code-premium.txt`. |
+| `sumrize-premium-outline-review-widget.html` | Premium card with a 2px black frame. GHL: `ghl-code-premium-outline.txt`. |
+
+`sumrize-card-face.png` and `google-g-black-ring.png` belong to the first premium draft (with chip)
+and stay online only because emails may already use them.
