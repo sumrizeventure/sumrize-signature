@@ -19,3 +19,26 @@ The images are served with GitHub Pages:
 **Keep this repository public and keep the file names.** Emails that have already
 been sent load the images from these addresses. To change an image, upload it under
 a new name and update the card, since mail apps cache images.
+
+## GoHighLevel (automatic emails)
+
+GHL's workflow email editor rewrites normal card code (links turn blue and underlined, the
+button disappears). `ghl-code.txt` is the card as images with links, which GHL keeps:
+open the workflow's Send Email action, switch the editor to source code, and paste the
+content of `ghl-code.txt` where the card should appear.
+
+| File | Purpose |
+| --- | --- |
+| `ghl-code.txt` | Paste-ready code for GHL: card image (links to the review page) + feedback line image (opens the email). |
+| `ghl-code-premium.txt` | The same for the premium card. |
+| `sumrize-card-image.png` | The card as one image (340 px wide, stored at 3×). |
+| `sumrize-feedback-image.png` | The grey feedback line as an image. |
+| `sumrize-premium-card-image.png` | The card as one image (340 px wide, stored at 3×). |
+| `sumrize-premium-feedback-image.png` | The grey feedback line as an image. |
+
+## Premium variant
+
+`sumrize-premium-review-widget.html` is the same card with a 2px black outline and a black
+"metal card" face (`sumrize-card-face.png`, chip, contactless symbol, VALUE > VANITY, MJB in gold)
+instead of the logo tile, and a Google G with a black ring (`google-g-black-ring.png`).
+Install it the same way as the normal card.
