@@ -45,6 +45,7 @@ graphite with a soft shadow, no chip, so it does not look like a payment card).
 | --- | --- |
 | `sumrize-premium-review-widget.html` | Premium card, light grey frame. GHL: `ghl-code-premium.txt`. |
 | `sumrize-premium-outline-review-widget.html` | Premium card with a 2px black frame. GHL: `ghl-code-premium-outline.txt`. |
+| `sumrize-premium-silver-review-widget.html` | Premium card with a brushed silver card face (`sumrize-card-face-silver.png`, SUMRIZE and VALUE > VANITY in black, MJB in gold). GHL: `ghl-code-premium-silver.txt`. |
 
 `sumrize-card-face.png` and `google-g-black-ring.png` belong to the first premium draft (with chip)
 and stay online only because emails may already use them.
